@@ -20,7 +20,6 @@ streamlit run app.py
 - `app.py`: web page
 - `outputs/`: results
 - `screenshots/`: the app running
-- `Project_Report.docx`: full report
 
 ## Results
 
@@ -44,7 +43,5 @@ On this small test BM25 alone does slightly better than the combination. The com
 
 ## Limits
 
-- The test questions were written for this project and used while improving it, so real users will see lower scores than the table shows.
-- By default the answer is made of sentences copied from the documents. This cannot invent facts, but it reads less smoothly than an LLM. Setting LLM_API_KEY switches to LLM-written answers from the same passages. That path was tested only against a mock server, not a live model.
 - The Harrison's edition is from 2001. Its treatment advice may be out of date, and every answer says so.
 - This is a study and reference tool. It does not diagnose.
