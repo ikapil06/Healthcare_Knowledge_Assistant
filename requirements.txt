@@ -1,0 +1,5 @@
+pymupdf
+scikit-learn>=1.4
+scipy
+numpy
+streamlit>=1.50
